@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.qiny",
+    "module": "qiny-analysis",
+    "version": "0.0.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.4"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.qiny",
+          "module": "qiny-core",
+          "version": {
+            "requires": "0.0.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "qiny-analysis-0.0.3.jar",
+          "url": "qiny-analysis-0.0.3.jar",
+          "size": 62219,
+          "sha512": "db143d9cc1c13bb691c722ed86d0260ac8686d00fe333b7d564b1411e884096a230bf6171ee6339a550ca8634d332258c3f8d9f74a9765eecbc40efcff44ce28",
+          "sha256": "200e5598d67058fb221a773d126ef3b19497ac0dddfef24aade676fddd99bd80",
+          "sha1": "c95705ebb1af58cc629841379ad1be78ab135bbf",
+          "md5": "1889cc5783d7b42e65f63f7ac21dbd4e"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.qiny",
+          "module": "qiny-core",
+          "version": {
+            "requires": "0.0.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "qiny-analysis-0.0.3.jar",
+          "url": "qiny-analysis-0.0.3.jar",
+          "size": 62219,
+          "sha512": "db143d9cc1c13bb691c722ed86d0260ac8686d00fe333b7d564b1411e884096a230bf6171ee6339a550ca8634d332258c3f8d9f74a9765eecbc40efcff44ce28",
+          "sha256": "200e5598d67058fb221a773d126ef3b19497ac0dddfef24aade676fddd99bd80",
+          "sha1": "c95705ebb1af58cc629841379ad1be78ab135bbf",
+          "md5": "1889cc5783d7b42e65f63f7ac21dbd4e"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "qiny-analysis-0.0.3-sources.jar",
+          "url": "qiny-analysis-0.0.3-sources.jar",
+          "size": 17658,
+          "sha512": "42f522b5c6656a9d688107b6d80e496506d6597b697eddc0047a97e152bc7f9ad9da1a2b2cb57e57f221bfba06118e5db7df8d714170dfdbee6650c1f2a60c20",
+          "sha256": "34b369c3ff50caf31ff38f9b965920c9ba31ab0da3f9824c5ddc1c0f69056423",
+          "sha1": "d09dabe7b1132dd293356814fff1fb05adf3540c",
+          "md5": "6d920f527251693358ce1efc84983bae"
+        }
+      ]
+    }
+  ]
+}

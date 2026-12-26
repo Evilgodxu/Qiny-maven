@@ -1,0 +1,102 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.qiny",
+    "module": "qiny-tag",
+    "version": "0.0.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.4"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "qiny-tag-0.0.3.jar",
+          "url": "qiny-tag-0.0.3.jar",
+          "size": 186362,
+          "sha512": "ce4bc4c133fb4544fade783832245ac56aee3967a1298a87d6aa7283a2c1b2bcf0a620de263e763451512db1d1c46a4905c9a6ef1aa35e37f50e530aacd95802",
+          "sha256": "b8eb76e209ff2daf9de52f431851d0ab3e674eddb625b16a51476c1149adbb04",
+          "sha1": "bb47417b7f2d813a6132cfc7fb65d349aa7aca73",
+          "md5": "b10e60a62de13d6b9830b6ed7335a138"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "qiny-tag-0.0.3.jar",
+          "url": "qiny-tag-0.0.3.jar",
+          "size": 186362,
+          "sha512": "ce4bc4c133fb4544fade783832245ac56aee3967a1298a87d6aa7283a2c1b2bcf0a620de263e763451512db1d1c46a4905c9a6ef1aa35e37f50e530aacd95802",
+          "sha256": "b8eb76e209ff2daf9de52f431851d0ab3e674eddb625b16a51476c1149adbb04",
+          "sha1": "bb47417b7f2d813a6132cfc7fb65d349aa7aca73",
+          "md5": "b10e60a62de13d6b9830b6ed7335a138"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "qiny-tag-0.0.3-sources.jar",
+          "url": "qiny-tag-0.0.3-sources.jar",
+          "size": 47011,
+          "sha512": "b7707dcbb45816c0c019a62b048c2590789787c18d9c46066e204dffabaf851d12c359def2f4cc650425a53a76d345a80170bb404b1eeb61723cab5fbdc3324c",
+          "sha256": "b950c984060a8c945c0226b97618be3877d77f4dff7929428babec50b51666d3",
+          "sha1": "794d43def972b81c767772e51778c15a02189e4d",
+          "md5": "8949b2395b6316d87dcd154ecad99a40"
+        }
+      ]
+    }
+  ]
+}

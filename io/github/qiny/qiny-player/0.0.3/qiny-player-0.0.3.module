@@ -1,0 +1,138 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.qiny",
+    "module": "qiny-player",
+    "version": "0.0.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.4"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.qiny",
+          "module": "qiny-core",
+          "version": {
+            "requires": "0.0.3"
+          }
+        },
+        {
+          "group": "io.github.qiny",
+          "module": "qiny-codec",
+          "version": {
+            "requires": "0.0.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "qiny-player-0.0.3.aar",
+          "url": "qiny-player-0.0.3.aar",
+          "size": 149688,
+          "sha512": "8d7aa51743ec4fa798875878ee8eb19c69aafe881eef42846bfd6800a1030a19fa6f4108ed76a9616ad14bb41a7d7b4e44abfa5c316df61734ffda33a8c23ff1",
+          "sha256": "61839b75cc4f7e1fcd46c054049d8ef008a3ed3444c8661ddeb2d0b84d9b348f",
+          "sha1": "6b100ecb9df9af5502289da5614d50b7ea20152c",
+          "md5": "b3926ef19a9bec2578b8614af7c72e47"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.20.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "io.github.qiny",
+          "module": "qiny-core",
+          "version": {
+            "requires": "0.0.3"
+          }
+        },
+        {
+          "group": "io.github.qiny",
+          "module": "qiny-codec",
+          "version": {
+            "requires": "0.0.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "qiny-player-0.0.3.aar",
+          "url": "qiny-player-0.0.3.aar",
+          "size": 149688,
+          "sha512": "8d7aa51743ec4fa798875878ee8eb19c69aafe881eef42846bfd6800a1030a19fa6f4108ed76a9616ad14bb41a7d7b4e44abfa5c316df61734ffda33a8c23ff1",
+          "sha256": "61839b75cc4f7e1fcd46c054049d8ef008a3ed3444c8661ddeb2d0b84d9b348f",
+          "sha1": "6b100ecb9df9af5502289da5614d50b7ea20152c",
+          "md5": "b3926ef19a9bec2578b8614af7c72e47"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "qiny-player-0.0.3-sources.jar",
+          "url": "qiny-player-0.0.3-sources.jar",
+          "size": 44008,
+          "sha512": "f560cc1ae37213af2b575d5f8bb8e9108181cfb016a43ff349b44bc2e59eabbd78a67f94c96393911ecaff9d424d5402ee407988f11a6977ae39b47620b84812",
+          "sha256": "1e46e8a8263ee6de49399bdbda3a78b66d73ba34a03cdda0d1d17408d4d264ae",
+          "sha1": "d8c83363f556253a395404bc0c6df3ff6ee65e3d",
+          "md5": "47b94ec2651836382a1c74556425d65d"
+        }
+      ]
+    }
+  ]
+}
