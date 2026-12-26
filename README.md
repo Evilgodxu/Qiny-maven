@@ -4,6 +4,14 @@
 
 仓库根地址：
 
+推荐（GitHub Pages CDN，国内可达性更好）：
+
+```
+https://evilgodxu.github.io/Qiny-maven/
+```
+
+备用（raw 源，部分网络环境下可能较慢）：
+
 ```
 https://raw.githubusercontent.com/Evilgodxu/Qiny-maven/main
 ```
@@ -15,7 +23,7 @@ https://raw.githubusercontent.com/Evilgodxu/Qiny-maven/main
 ```kotlin
 dependencyResolutionManagement {
     repositories {
-        maven { url = uri("https://raw.githubusercontent.com/Evilgodxu/Qiny-maven/main") }
+        maven { url = uri("https://evilgodxu.github.io/Qiny-maven/") }
         google()
         mavenCentral() // 协程、androidx.media 等外部传递依赖
     }
