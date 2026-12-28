@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.qiny",
+    "module": "qiny-core",
+    "version": "0.0.4",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.4"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "qiny-core-0.0.4.jar",
+          "url": "qiny-core-0.0.4.jar",
+          "size": 251916,
+          "sha512": "19c7b5234bc3febe519a8814b12ab3dac2d3147ff4b489f7480d7104f50ebd521bd45f036086dce387c896cc8aeef3ecb7da77712ce082825b3ace6f14958802",
+          "sha256": "33e44f6e73c80af2c574037cc58d57e0ffbe8ce2e3a9817a8990d0e777f591cf",
+          "sha1": "b3966e4cd7baafafc0a55274862303b7090bd187",
+          "md5": "b353ccf87b1ad774c6054699305afc55"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "qiny-core-0.0.4.jar",
+          "url": "qiny-core-0.0.4.jar",
+          "size": 251916,
+          "sha512": "19c7b5234bc3febe519a8814b12ab3dac2d3147ff4b489f7480d7104f50ebd521bd45f036086dce387c896cc8aeef3ecb7da77712ce082825b3ace6f14958802",
+          "sha256": "33e44f6e73c80af2c574037cc58d57e0ffbe8ce2e3a9817a8990d0e777f591cf",
+          "sha1": "b3966e4cd7baafafc0a55274862303b7090bd187",
+          "md5": "b353ccf87b1ad774c6054699305afc55"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "qiny-core-0.0.4-sources.jar",
+          "url": "qiny-core-0.0.4-sources.jar",
+          "size": 56413,
+          "sha512": "0e51759f862dcf79c95331eea3c5f6140b3a0d3c448ec0a9139063e0f38dc91ed2ad6d5dd0fd3db7cb2007c1739d69ba902b8d4b1e7fc0297a80067598b140bb",
+          "sha256": "fc93f9a41433715929f75db96388718c87fd1e72ecbff5c21823966c6f09e8e8",
+          "sha1": "a238c47780f2fdb4322a3cc16628f88f24342fca",
+          "md5": "6a1ce076837297d88300d7a4636a1c6e"
+        }
+      ]
+    }
+  ]
+}

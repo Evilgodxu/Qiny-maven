@@ -1,0 +1,145 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.qiny",
+    "module": "qiny-usb",
+    "version": "0.0.4",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.4"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.qiny",
+          "module": "qiny-core",
+          "version": {
+            "requires": "0.0.4"
+          }
+        },
+        {
+          "group": "io.github.qiny",
+          "module": "qiny-native",
+          "version": {
+            "requires": "0.0.4"
+          }
+        },
+        {
+          "group": "io.github.qiny",
+          "module": "qiny-player",
+          "version": {
+            "requires": "0.0.4"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "qiny-usb-0.0.4.aar",
+          "url": "qiny-usb-0.0.4.aar",
+          "size": 257270,
+          "sha512": "766af588f6fd6c9a7f76106bc53ba110dba2c7dd66f17ed053e97c4741a92d6e4e03c2d008888e7b02595e2915e6c78a877736eb9fb01897b99ef629e458a5dc",
+          "sha256": "625d090a5ad915ac477bbf454f7debc9fc7dcf4b8b80fbb9dfc50cbbf9a86481",
+          "sha1": "4b2b13665028b467f544de2d187f2b233cb7555d",
+          "md5": "babd058a88af6fb0edaac490599d240e"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.20.0"
+          }
+        },
+        {
+          "group": "io.github.qiny",
+          "module": "qiny-core",
+          "version": {
+            "requires": "0.0.4"
+          }
+        },
+        {
+          "group": "io.github.qiny",
+          "module": "qiny-native",
+          "version": {
+            "requires": "0.0.4"
+          }
+        },
+        {
+          "group": "io.github.qiny",
+          "module": "qiny-player",
+          "version": {
+            "requires": "0.0.4"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "qiny-usb-0.0.4.aar",
+          "url": "qiny-usb-0.0.4.aar",
+          "size": 257270,
+          "sha512": "766af588f6fd6c9a7f76106bc53ba110dba2c7dd66f17ed053e97c4741a92d6e4e03c2d008888e7b02595e2915e6c78a877736eb9fb01897b99ef629e458a5dc",
+          "sha256": "625d090a5ad915ac477bbf454f7debc9fc7dcf4b8b80fbb9dfc50cbbf9a86481",
+          "sha1": "4b2b13665028b467f544de2d187f2b233cb7555d",
+          "md5": "babd058a88af6fb0edaac490599d240e"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "qiny-usb-0.0.4-sources.jar",
+          "url": "qiny-usb-0.0.4-sources.jar",
+          "size": 68010,
+          "sha512": "574ca69e53a2c921d91153b8626a9fff7a0e770510186dcf83569955b417f61022d54ebd8a57ab82640c4da6e93eeeee3bb34b3b6c87ae194f559e9200ee1bde",
+          "sha256": "4c78fad378b83d5aa23138695f1be06c062efd89a3393e189a275d84d81e77c1",
+          "sha1": "1b8d3c0c98f810428f454e1f541be7a361f9592b",
+          "md5": "67d9b7c70b52689c82a778b0a7d1f330"
+        }
+      ]
+    }
+  ]
+}
